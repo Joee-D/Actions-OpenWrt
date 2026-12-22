@@ -65,4 +65,4 @@ jobs:
           ls *combined-efi.img* >/dev/null
           rm -rf packages
           tag=$(date +%Y.%m.%d-%H%M)-${GITHUB_RUN_NUMBER}
-          gh release create "$tag" --title "$tag" --notes "Automated OpenWrt firmware build." ./*
+          gh release create "$tag" --repo "$GITHUB_REPOSITORY" --title "$tag" --notes "Automated OpenWrt firmware build." ./*
