@@ -10,6 +10,9 @@ CONFIG_TARGET_ROOTFS_PARTSIZE=2048
 # CONFIG_KERNEL_DEBUG_INFO is not set
 CONFIG_PACKAGE_kmod-tcp-bbr=y
 
+# nikki 来自自定义 feed，不在 downloads.openwrt.org；不要生成无效的官方源条目
+# CONFIG_FEED_nikki is not set
+
 # 自动带上已选 LuCI 应用的 zh-cn 语言包
 CONFIG_LUCI_LANG_zh_Hans=y
 CONFIG_PACKAGE_luci=y
